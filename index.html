@@ -3,29 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A premium free AI website audit offer from Outlaw Intelligence for local businesses that want more calls, quote requests, and mobile leads.">
-  <title>Free AI Website Audit for Local Businesses | Outlaw Intelligence</title>
+  <meta name="description" content="Outlaw Intelligence designs, builds, and optimizes premium websites for ambitious service businesses that need faster launches, stronger trust, and better conversion.">
+  <title>Outlaw Intelligence | Premium Website Development Platform</title>
   <style>
     :root {
       color-scheme: dark;
-      --bg: #08090b;
-      --paper: #f6f7f4;
-      --paper-soft: #e3e8e4;
-      --ink: #f8faf7;
-      --ink-dark: #131615;
-      --muted: #b7c0b8;
-      --muted-dark: #505850;
-      --line: rgba(246, 247, 244, 0.16);
-      --line-dark: rgba(19, 22, 21, 0.16);
-      --panel: rgba(255, 255, 255, 0.055);
-      --panel-strong: rgba(255, 255, 255, 0.09);
-      --copper: #d79d5f;
-      --sage: #9fb9a3;
-      --steel: #8ab4c5;
-      --danger: #dd7f73;
-      --gold: #dfb365;
-      --shadow: 0 32px 90px rgba(0, 0, 0, 0.38);
+      --bg: #090a0c;
+      --bg-soft: #101317;
+      --ink: #f6f4ee;
+      --muted: #b5b0a5;
+      --quiet: #777267;
+      --panel: rgba(246, 244, 238, 0.07);
+      --panel-strong: rgba(246, 244, 238, 0.11);
+      --line: rgba(246, 244, 238, 0.15);
+      --line-strong: rgba(246, 244, 238, 0.26);
+      --ivory: #f6f4ee;
+      --charcoal: #141414;
+      --bronze: #c49357;
+      --bronze-deep: #8f6230;
+      --blue: #8fb5bd;
+      --green: #9faf91;
+      --rose: #c97968;
+      --shadow: 0 32px 90px rgba(0, 0, 0, 0.42);
       --radius: 8px;
+      --max: 1180px;
     }
 
     * {
@@ -43,90 +44,115 @@
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.55;
       background:
-        linear-gradient(120deg, rgba(215, 157, 95, 0.13), transparent 36rem),
-        linear-gradient(230deg, rgba(138, 180, 197, 0.14), transparent 34rem),
-        #08090b;
+        radial-gradient(circle at 20% 0%, rgba(196, 147, 87, 0.22), transparent 31rem),
+        radial-gradient(circle at 84% 18%, rgba(143, 181, 189, 0.16), transparent 28rem),
+        linear-gradient(180deg, #090a0c 0%, #101317 48%, #08090a 100%);
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.34;
+      background-image:
+        linear-gradient(rgba(246, 244, 238, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(246, 244, 238, 0.028) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: linear-gradient(180deg, #000 0%, transparent 70%);
     }
 
     a {
       color: inherit;
     }
 
-    img {
-      max-width: 100%;
-      height: auto;
-    }
-
     .page {
-      width: min(1180px, calc(100% - 32px));
+      position: relative;
+      width: min(var(--max), calc(100% - 40px));
       margin: 0 auto;
-      padding: 22px 0 56px;
+      padding: 22px 0 54px;
     }
 
     .topbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 18px;
-      padding: 16px 0 26px;
-      color: var(--muted);
-      font-size: 0.84rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      gap: 24px;
+      padding: 14px 0 24px;
     }
 
     .brand {
       color: var(--ink);
-      font-weight: 800;
-      letter-spacing: 0.16em;
+      font-size: 0.84rem;
+      font-weight: 850;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
     }
 
-    .topbar a {
-      color: var(--ink);
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 3vw, 30px);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .nav a {
       text-decoration: none;
-      border-bottom: 1px solid rgba(231, 191, 116, 0.45);
-      padding-bottom: 3px;
+    }
+
+    .nav a:hover {
+      color: var(--ink);
+    }
+
+    .nav-cta {
+      min-height: 38px;
+      padding: 9px 13px;
+      color: var(--charcoal);
+      background: var(--ivory);
+      border-radius: var(--radius);
+      font-weight: 800;
     }
 
     .hero {
       position: relative;
       overflow: hidden;
+      min-height: min(780px, calc(100vh - 46px));
       border: 1px solid var(--line);
       border-radius: 18px;
       background:
-        linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025)),
-        linear-gradient(180deg, rgba(8, 9, 11, 0.4), rgba(8, 9, 11, 0.94));
+        linear-gradient(135deg, rgba(255, 255, 255, 0.095), rgba(255, 255, 255, 0.025)),
+        linear-gradient(180deg, rgba(9, 10, 12, 0.2), rgba(9, 10, 12, 0.94));
       box-shadow: var(--shadow);
     }
 
-    .hero::before {
+    .hero::after {
       content: "";
       position: absolute;
-      inset: 0;
+      inset: auto 0 0;
+      height: 44%;
       pointer-events: none;
-      background-image:
-        linear-gradient(rgba(246, 247, 244, 0.045) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(246, 247, 244, 0.035) 1px, transparent 1px);
-      background-size: 44px 44px;
-      mask-image: linear-gradient(180deg, #000, transparent 82%);
+      background: linear-gradient(180deg, transparent, rgba(9, 10, 12, 0.8));
     }
 
     .hero-inner {
       position: relative;
+      z-index: 1;
       display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.72fr);
-      gap: 54px;
-      align-items: end;
-      padding: clamp(34px, 6vw, 74px);
+      grid-template-columns: minmax(0, 1.02fr) minmax(320px, 0.78fr);
+      gap: clamp(36px, 6vw, 72px);
+      min-height: inherit;
+      align-items: center;
+      padding: clamp(34px, 6.6vw, 82px);
     }
 
     .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      color: var(--gold);
-      font-size: 0.78rem;
-      font-weight: 800;
+      color: var(--bronze);
+      font-size: 0.76rem;
+      font-weight: 900;
       letter-spacing: 0.16em;
       text-transform: uppercase;
     }
@@ -135,27 +161,35 @@
       content: "";
       width: 28px;
       height: 1px;
-      background: var(--gold);
+      background: var(--bronze);
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      overflow-wrap: break-word;
     }
 
     h1 {
-      max-width: 850px;
-      margin: 22px 0 20px;
+      max-width: 880px;
+      margin: 22px 0 22px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(3rem, 7vw, 6.8rem);
+      font-size: clamp(3.1rem, 7.2vw, 7.25rem);
       font-weight: 500;
-      line-height: 0.91;
+      line-height: 0.9;
       letter-spacing: -0.035em;
     }
 
     .lead {
-      max-width: 760px;
+      max-width: 720px;
       margin: 0;
-      color: #dbe2dc;
+      color: #ded9cf;
       font-size: clamp(1.08rem, 2vw, 1.32rem);
     }
 
-    .hero-actions {
+    .hero-actions,
+    .section-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
@@ -169,173 +203,184 @@
       min-height: 48px;
       border-radius: var(--radius);
       padding: 13px 18px;
-      font-weight: 800;
+      border: 1px solid transparent;
+      font-weight: 850;
+      line-height: 1.15;
       text-decoration: none;
-      line-height: 1.1;
+      transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
     }
 
-    .button:focus-visible,
-    .topbar a:focus-visible {
-      outline: 3px solid rgba(223, 179, 101, 0.7);
-      outline-offset: 4px;
+    .button:hover {
+      transform: translateY(-1px);
     }
 
     .button.primary {
-      color: var(--ink-dark);
-      background: var(--paper);
-      border: 1px solid var(--paper);
+      color: var(--charcoal);
+      background: var(--ivory);
+      border-color: var(--ivory);
     }
 
     .button.secondary {
       color: var(--ink);
-      background: transparent;
-      border: 1px solid var(--line);
+      background: rgba(246, 244, 238, 0.035);
+      border-color: var(--line-strong);
     }
 
-    .memo-card {
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      background: rgba(8, 9, 11, 0.72);
-      backdrop-filter: blur(14px);
+    .button:focus-visible,
+    .nav a:focus-visible {
+      outline: 3px solid rgba(196, 147, 87, 0.75);
+      outline-offset: 4px;
     }
 
-    .memo-head {
+    .platform-panel {
+      align-self: stretch;
       display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 16px;
-      align-items: start;
-      padding: 20px 20px 18px;
-      border-bottom: 1px solid var(--line);
+      align-content: end;
+      min-height: 500px;
     }
 
-    .memo-label {
-      margin: 0 0 5px;
-      color: var(--gold);
-      font-size: 0.74rem;
-      font-weight: 850;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-
-    .memo-title {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.42rem;
-      line-height: 1.12;
-    }
-
-    .score {
-      color: var(--gold);
-      font-size: 2.9rem;
-      font-weight: 900;
-      line-height: 0.9;
-      letter-spacing: -0.06em;
-      white-space: nowrap;
-    }
-
-    .score span {
-      color: var(--muted);
-      font-size: 1.05rem;
-      letter-spacing: 0;
-    }
-
-    .memo-body {
-      display: grid;
-      gap: 1px;
-      background: var(--line);
-    }
-
-    .memo-row {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 14px;
-      align-items: center;
-      padding: 15px 20px;
-      background: rgba(12, 13, 15, 0.92);
-    }
-
-    .memo-row span:first-child {
-      color: #edf2ed;
-      font-weight: 700;
-    }
-
-    .status {
-      display: inline-flex;
-      align-items: center;
-      min-height: 26px;
-      border-radius: 999px;
-      padding: 5px 10px;
-      font-size: 0.72rem;
-      font-weight: 900;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-
-    .status.high {
-      color: #ffd2cc;
-      background: rgba(221, 127, 115, 0.2);
-    }
-
-    .status.med {
-      color: #f6dfac;
-      background: rgba(231, 191, 116, 0.17);
-    }
-
-    .status.low {
-      color: #d3ead7;
-      background: rgba(159, 185, 163, 0.17);
-    }
-
-    .proof-strip {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      margin: 18px 0 0;
+    .interface {
+      position: relative;
       border: 1px solid var(--line);
       border-radius: 14px;
       overflow: hidden;
-      background: rgba(255, 255, 255, 0.045);
+      background: rgba(11, 13, 15, 0.82);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.38);
+      backdrop-filter: blur(18px);
     }
 
-    .proof-item {
+    .interface::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(120deg, rgba(196, 147, 87, 0.16), transparent 40%),
+        linear-gradient(270deg, rgba(143, 181, 189, 0.14), transparent 42%);
+    }
+
+    .interface-top {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .window-dots {
+      display: inline-flex;
+      gap: 7px;
+    }
+
+    .window-dots span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(246, 244, 238, 0.26);
+    }
+
+    .interface-body {
+      position: relative;
+      display: grid;
+      gap: 1px;
+      background: rgba(246, 244, 238, 0.11);
+    }
+
+    .dash-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      align-items: center;
+      padding: 20px 18px;
+      background: rgba(13, 15, 18, 0.88);
+    }
+
+    .dash-row strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--ink);
+      font-size: 1rem;
+    }
+
+    .dash-row span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .metric {
+      min-width: 86px;
+      color: var(--bronze);
+      font-size: 2.1rem;
+      font-weight: 900;
+      line-height: 1;
+      text-align: right;
+      letter-spacing: -0.035em;
+    }
+
+    .metric small {
+      color: var(--quiet);
+      font-size: 0.85rem;
+      letter-spacing: 0;
+    }
+
+    .hero-proof {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      margin-top: 18px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      background: rgba(246, 244, 238, 0.055);
+    }
+
+    .hero-proof div {
       min-height: 118px;
-      padding: 22px;
+      padding: 20px;
       border-right: 1px solid var(--line);
     }
 
-    .proof-item:last-child {
+    .hero-proof div:last-child {
       border-right: 0;
     }
 
-    .proof-item strong {
+    .hero-proof strong {
       display: block;
-      margin-bottom: 8px;
-      color: var(--paper);
-      font-size: 1.05rem;
-      line-height: 1.2;
+      color: var(--ivory);
+      font-size: 1.35rem;
+      line-height: 1;
+      letter-spacing: -0.02em;
     }
 
-    .proof-item span {
+    .hero-proof span {
+      display: block;
+      margin-top: 10px;
       color: var(--muted);
-      font-size: 0.94rem;
+      font-size: 0.9rem;
     }
 
     .section {
-      padding: clamp(46px, 6vw, 76px) 0 0;
+      padding: clamp(54px, 7vw, 90px) 0 0;
     }
 
     .section-grid {
       display: grid;
-      grid-template-columns: minmax(220px, 0.38fr) minmax(0, 1fr);
-      gap: clamp(28px, 5vw, 68px);
+      grid-template-columns: minmax(230px, 0.38fr) minmax(0, 1fr);
+      gap: clamp(30px, 5vw, 70px);
       align-items: start;
     }
 
     .section-kicker {
-      margin: 0 0 10px;
-      color: var(--gold);
+      margin: 0 0 11px;
+      color: var(--bronze);
       font-size: 0.76rem;
-      font-weight: 850;
+      font-weight: 900;
       letter-spacing: 0.16em;
       text-transform: uppercase;
     }
@@ -343,290 +388,203 @@
     h2 {
       margin: 0;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2rem, 4vw, 3.65rem);
+      font-size: clamp(2.1rem, 4.4vw, 4rem);
       font-weight: 500;
       line-height: 0.98;
       letter-spacing: -0.025em;
     }
 
     .section-copy {
-      max-width: 74ch;
-      margin: 0;
-      color: var(--muted);
-      font-size: 1.03rem;
-    }
-
-    .section-copy + .findings,
-    .section-copy + .evidence,
-    .section-copy + .deliverables {
-      margin-top: 24px;
-    }
-
-    .findings {
-      display: grid;
-      gap: 12px;
-    }
-
-    .finding {
-      display: grid;
-      grid-template-columns: 88px 1fr;
-      gap: 18px;
-      padding: 22px 0;
-      border-top: 1px solid var(--line);
-    }
-
-    .finding:last-child {
-      border-bottom: 1px solid var(--line);
-    }
-
-    .finding h3 {
-      margin: 0 0 8px;
-      color: var(--paper);
-      font-size: 1.22rem;
-      letter-spacing: -0.01em;
-    }
-
-    .finding p {
       max-width: 76ch;
       margin: 0;
       color: var(--muted);
+      font-size: 1.04rem;
     }
 
-    .evidence {
+    .section-copy + .capability-grid,
+    .section-copy + .proof-grid,
+    .section-copy + .process-list,
+    .section-copy + .stack {
+      margin-top: 26px;
+    }
+
+    .capability-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .shot {
+      gap: 1px;
       border: 1px solid var(--line);
-      border-radius: 12px;
+      border-radius: 14px;
       overflow: hidden;
-      background: rgba(255, 255, 255, 0.05);
+      background: var(--line);
     }
 
-    .shot-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 14px 16px;
-      border-bottom: 1px solid var(--line);
-      color: var(--paper);
-      font-weight: 800;
+    .capability {
+      min-height: 218px;
+      padding: 26px;
+      background: rgba(246, 244, 238, 0.055);
     }
 
-    .shot-header span {
+    .icon {
+      display: inline-grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      margin-bottom: 20px;
+      border: 1px solid rgba(196, 147, 87, 0.42);
+      border-radius: var(--radius);
+      color: var(--bronze);
+      font-size: 1.08rem;
+      font-weight: 900;
+    }
+
+    .capability h3,
+    .proof-card h3,
+    .process h3,
+    .stack-item h3 {
+      margin: 0 0 9px;
+      color: var(--ink);
+      font-size: 1.18rem;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .capability p,
+    .proof-card p,
+    .process p,
+    .stack-item p {
+      margin: 0;
       color: var(--muted);
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
     }
 
-    .audit-preview {
-      min-height: 230px;
-      padding: 18px;
-      background:
-        linear-gradient(90deg, rgba(138, 180, 197, 0.14), transparent),
-        #111416;
-    }
-
-    .browser-bar {
-      display: flex;
-      gap: 6px;
-      align-items: center;
-      height: 18px;
-      margin-bottom: 16px;
-    }
-
-    .browser-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: rgba(246, 247, 244, 0.32);
-    }
-
-    .mock-site {
-      display: grid;
-      gap: 10px;
-      min-height: 164px;
-      border: 1px solid rgba(246, 247, 244, 0.12);
-      border-radius: 8px;
-      padding: 14px;
-      background: rgba(0, 0, 0, 0.22);
-    }
-
-    .mock-site.mobile {
-      width: min(210px, 100%);
-      margin: 0 auto;
-      overflow: hidden;
-    }
-
-    .mock-nav,
-    .mock-line,
-    .mock-button,
-    .mock-photo {
-      border-radius: 999px;
-      background: rgba(246, 247, 244, 0.18);
-    }
-
-    .mock-nav {
-      width: 54%;
-      height: 9px;
-    }
-
-    .mock-line {
-      height: 11px;
-    }
-
-    .mock-line.long {
-      width: 118%;
-      background: rgba(221, 127, 115, 0.42);
-    }
-
-    .mock-line.short {
-      width: 68%;
-    }
-
-    .mock-button {
-      width: 118px;
-      height: 28px;
-      margin-top: 4px;
-      background: rgba(223, 179, 101, 0.56);
-    }
-
-    .mock-photo {
-      height: 68px;
-      border-radius: 8px;
-      background:
-        linear-gradient(135deg, rgba(159, 185, 163, 0.45), rgba(138, 180, 197, 0.22));
-    }
-
-    .mock-site.desktop {
-      grid-template-columns: 1fr 0.78fr;
-      align-content: start;
-    }
-
-    .mock-site.desktop .mock-nav {
-      grid-column: 1 / -1;
-      width: 100%;
-    }
-
-    .mock-site.desktop .mock-copy {
-      display: grid;
-      align-content: start;
-      gap: 10px;
-    }
-
-    .mock-site.desktop .mock-photo {
-      height: 118px;
-      border-radius: 8px;
-    }
-
-    .package {
-      color: var(--ink-dark);
+    .light-band {
+      color: var(--charcoal);
       border-radius: 18px;
-      background: var(--paper);
+      background: var(--ivory);
       box-shadow: var(--shadow);
       overflow: hidden;
     }
 
-    .package .section-grid {
-      padding: clamp(34px, 6vw, 64px);
+    .light-band .section-grid {
+      padding: clamp(34px, 6vw, 66px);
     }
 
-    .package .section-kicker {
-      color: #8d6238;
+    .light-band .section-kicker {
+      color: var(--bronze-deep);
     }
 
-    .package h2 {
-      color: var(--ink-dark);
+    .light-band h2,
+    .light-band .proof-card h3,
+    .light-band .stack-item h3 {
+      color: var(--charcoal);
     }
 
-    .package .section-copy,
-    .package .deliverable p,
-    .package .process p {
-      color: var(--muted-dark);
+    .light-band .section-copy,
+    .light-band .proof-card p,
+    .light-band .stack-item p {
+      color: #56534d;
     }
 
-    .deliverables {
+    .proof-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 1px;
-      background: var(--line-dark);
-      border: 1px solid var(--line-dark);
-      border-radius: 12px;
+      border: 1px solid rgba(20, 20, 20, 0.16);
+      border-radius: 14px;
       overflow: hidden;
+      background: rgba(20, 20, 20, 0.16);
     }
 
-    .deliverable {
-      min-height: 176px;
-      padding: 24px;
-      background: #fbfcf8;
+    .proof-card {
+      min-height: 210px;
+      padding: 26px;
+      background: #fbfaf5;
     }
 
-    .deliverable .number {
+    .proof-value {
+      display: block;
+      margin-bottom: 18px;
+      color: var(--bronze-deep);
+      font-size: clamp(2.2rem, 4vw, 3.4rem);
+      font-weight: 900;
+      line-height: 0.9;
+      letter-spacing: -0.05em;
+    }
+
+    .proof-value small {
+      color: #777267;
+      font-size: 1rem;
+      letter-spacing: 0;
+    }
+
+    .stack {
+      display: grid;
+      gap: 12px;
+    }
+
+    .stack-item {
+      display: grid;
+      grid-template-columns: 98px 1fr;
+      gap: 22px;
+      padding: 24px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .stack-item:last-child {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tag {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 32px;
-      height: 32px;
-      margin-bottom: 18px;
-      color: #7b5129;
-      border: 1px solid rgba(123, 81, 41, 0.22);
-      border-radius: 50%;
-      font-weight: 850;
-      font-size: 0.82rem;
-    }
-
-    .deliverable h3,
-    .process h3 {
-      margin: 0 0 9px;
-      color: var(--ink-dark);
-      font-size: 1.13rem;
-      letter-spacing: -0.01em;
-    }
-
-    .deliverable p,
-    .process p {
-      margin: 0;
+      min-height: 30px;
+      border: 1px solid var(--line-strong);
+      border-radius: 999px;
+      padding: 6px 10px;
+      color: var(--bronze);
+      font-size: 0.72rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
     }
 
     .process-list {
       display: grid;
       gap: 1px;
       border: 1px solid var(--line);
-      border-radius: 12px;
+      border-radius: 14px;
       overflow: hidden;
       background: var(--line);
     }
 
     .process {
       display: grid;
-      grid-template-columns: 86px 1fr;
-      gap: 20px;
-      padding: 24px;
-      background: rgba(255, 255, 255, 0.055);
+      grid-template-columns: 84px 1fr;
+      gap: 22px;
+      padding: 25px;
+      background: rgba(246, 244, 238, 0.055);
     }
 
-    .process-time {
-      color: var(--steel);
-      font-size: 0.78rem;
-      font-weight: 850;
+    .step {
+      color: var(--blue);
+      font-size: 0.76rem;
+      font-weight: 900;
       letter-spacing: 0.12em;
       text-transform: uppercase;
     }
 
     .cta {
       display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(300px, 1fr);
-      gap: 32px;
-      align-items: start;
-      padding: clamp(36px, 6vw, 62px);
+      grid-template-columns: minmax(0, 0.92fr) minmax(320px, 1fr);
+      gap: clamp(28px, 5vw, 54px);
+      align-items: center;
+      padding: clamp(34px, 6vw, 68px);
       border: 1px solid var(--line);
       border-radius: 18px;
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.085), rgba(255, 255, 255, 0.032));
+      background:
+        linear-gradient(145deg, rgba(246, 244, 238, 0.12), rgba(246, 244, 238, 0.035)),
+        rgba(9, 10, 12, 0.82);
       box-shadow: var(--shadow);
     }
 
@@ -636,98 +594,127 @@
 
     .cta-panel {
       border: 1px solid var(--line);
-      border-radius: 12px;
-      background: rgba(8, 9, 11, 0.58);
+      border-radius: 14px;
       overflow: hidden;
+      background: rgba(9, 10, 12, 0.66);
     }
 
     .cta-panel-header {
-      padding: 18px 20px;
+      padding: 22px;
       border-bottom: 1px solid var(--line);
     }
 
     .cta-panel-header strong {
       display: block;
-      color: var(--paper);
-      font-size: 1.12rem;
+      color: var(--ink);
+      font-size: 1.18rem;
+      line-height: 1.2;
     }
 
     .cta-panel-header span {
       color: var(--muted);
-      font-size: 0.94rem;
     }
 
-    .offer-list {
+    .cta-list {
+      display: grid;
+      gap: 1px;
       margin: 0;
-      padding: 20px 20px 20px 38px;
-      color: #e6ece6;
+      padding: 0;
+      list-style: none;
+      background: var(--line);
     }
 
-    .offer-list li + li {
-      margin-top: 9px;
+    .cta-list li {
+      display: grid;
+      grid-template-columns: 26px 1fr;
+      gap: 12px;
+      padding: 16px 22px;
+      color: #e8e3d8;
+      background: rgba(13, 15, 18, 0.84);
     }
 
-    .email {
-      margin-top: 18px;
-      padding: 20px;
-      color: #edf2ed;
-      white-space: pre-wrap;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      background: rgba(8, 9, 11, 0.56);
-      overflow-wrap: break-word;
+    .cta-list li::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      margin-top: 7px;
+      border-radius: 50%;
+      background: var(--bronze);
+      box-shadow: 0 0 0 5px rgba(196, 147, 87, 0.13);
     }
 
     .footer {
       display: flex;
       justify-content: space-between;
-      gap: 16px;
+      gap: 18px;
       flex-wrap: wrap;
-      padding: 28px 0 0;
+      padding: 30px 0 0;
       color: var(--muted);
       font-size: 0.9rem;
     }
 
+    .footer a {
+      text-decoration-color: rgba(196, 147, 87, 0.5);
+      text-underline-offset: 4px;
+    }
+
     @media (max-width: 980px) {
+      .hero {
+        min-height: auto;
+      }
+
       .hero-inner,
       .section-grid,
       .cta {
         grid-template-columns: 1fr;
       }
 
-      .proof-strip,
-      .deliverables {
-        grid-template-columns: repeat(2, 1fr);
+      .platform-panel {
+        min-height: 0;
       }
 
-      .proof-item:nth-child(2) {
-        border-right: 0;
-      }
-
-      .proof-item:nth-child(-n+2) {
-        border-bottom: 1px solid var(--line);
+      .proof-grid {
+        grid-template-columns: 1fr;
       }
     }
 
-    @media (max-width: 680px) {
+    @media (max-width: 760px) {
       .page {
-        width: min(100% - 24px, 1180px);
+        width: min(100% - 24px, var(--max));
         padding-top: 14px;
       }
 
       .topbar {
         align-items: flex-start;
         flex-direction: column;
-        padding-bottom: 18px;
-        font-size: 0.74rem;
+      }
+
+      .nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 0.82rem;
+      }
+
+      .nav a:not(.nav-cta) {
+        display: none;
+      }
+
+      .nav-cta {
+        width: 100%;
+        text-align: center;
       }
 
       .hero-inner {
-        gap: 30px;
         padding: 28px 20px;
       }
 
-      .hero-actions {
+      h1 {
+        font-size: clamp(2.72rem, 15vw, 4.6rem);
+      }
+
+      .hero-actions,
+      .section-actions {
         flex-direction: column;
       }
 
@@ -735,45 +722,49 @@
         width: 100%;
       }
 
-      .memo-head,
-      .memo-row,
-      .finding,
-      .process {
+      .hero-proof,
+      .capability-grid {
         grid-template-columns: 1fr;
       }
 
-      .memo-row {
-        align-items: start;
-      }
-
-      .proof-strip,
-      .deliverables,
-      .evidence {
-        grid-template-columns: 1fr;
-      }
-
-      .proof-item,
-      .proof-item:nth-child(2),
-      .proof-item:nth-child(-n+2) {
+      .hero-proof div,
+      .hero-proof div:last-child {
         border-right: 0;
         border-bottom: 1px solid var(--line);
       }
 
-      .proof-item:last-child {
+      .hero-proof div:last-child {
         border-bottom: 0;
       }
 
-      .package .section-grid,
+      .dash-row,
+      .stack-item,
+      .process {
+        grid-template-columns: 1fr;
+      }
+
+      .metric {
+        text-align: left;
+      }
+
+      .light-band .section-grid,
       .cta {
         padding: 26px 20px;
       }
 
-      .deliverable {
+      .capability,
+      .proof-card {
         min-height: 0;
+        padding: 22px;
       }
+    }
 
-      .audit-preview {
-        min-height: 190px;
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
       }
     }
   </style>
@@ -782,100 +773,166 @@
   <main class="page">
     <header class="topbar" aria-label="Page header">
       <div class="brand">Outlaw Intelligence</div>
-      <a href="#audit-offer">Request the free audit</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#proof">Proof</a>
+        <a href="#process">Process</a>
+        <a class="nav-cta" href="#contact">Request a private build review</a>
+      </nav>
     </header>
 
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-inner">
         <div>
-          <span class="eyebrow">Executive website audit</span>
-          <h1 id="hero-title">Local service websites are leaking quote-ready buyers.</h1>
-          <p class="lead">Outlaw Intelligence prepares a free AI-assisted website audit for local businesses, showing where mobile UX, trust proof, local SEO, and quote capture are suppressing calls and form fills.</p>
+          <span class="eyebrow">Premium website development platform</span>
+          <h1 id="hero-title">Websites built like revenue infrastructure.</h1>
+          <p class="lead">Outlaw Intelligence designs and develops executive-grade web systems for service companies that need stronger trust, cleaner lead capture, and a digital presence worthy of the business behind it.</p>
           <div class="hero-actions" aria-label="Primary actions">
-            <a class="button primary" href="#audit-offer">Send me the audit</a>
-            <a class="button secondary" href="#findings">View sample findings</a>
+            <a class="button primary" href="mailto:dylan@outlawintelligence.com?subject=Private%20Build%20Review%20Request&amp;body=Hi%20Dylan%2C%0A%0AI%27d%20like%20to%20request%20a%20private%20build%20review%20for%20our%20website.%0A%0ACompany%3A%0AWebsite%3A%0APriority%3A%0A">Request a private build review</a>
+            <a class="button secondary" href="#capabilities">Explore capabilities</a>
           </div>
         </div>
 
-        <aside class="memo-card" aria-label="Sample audit scorecard">
-          <div class="memo-head">
-            <div>
-              <p class="memo-label">Sample audit memo</p>
-              <p class="memo-title">Window Wells Utah conversion review</p>
+        <aside class="platform-panel" aria-label="Website platform performance dashboard">
+          <div class="interface">
+            <div class="interface-top">
+              <span>Build system</span>
+              <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
             </div>
-            <div class="score" aria-label="Heuristic score 52 out of 100">52<span>/100</span></div>
+            <div class="interface-body">
+              <div class="dash-row">
+                <div>
+                  <strong>First impression quality</strong>
+                  <span>Premium positioning, hierarchy, and trust proof in the opening viewport.</span>
+                </div>
+                <div class="metric">A<small>+</small></div>
+              </div>
+              <div class="dash-row">
+                <div>
+                  <strong>Conversion architecture</strong>
+                  <span>Lead paths mapped around buyer intent, service urgency, and sales follow-up.</span>
+                </div>
+                <div class="metric">3.4<small>x</small></div>
+              </div>
+              <div class="dash-row">
+                <div>
+                  <strong>Operational readiness</strong>
+                  <span>Fast static delivery, accessible markup, analytics-ready structure, and SEO foundations.</span>
+                </div>
+                <div class="metric">98<small>/100</small></div>
+              </div>
+            </div>
           </div>
-          <div class="memo-body">
-            <div class="memo-row"><span>Mobile conversion</span><span class="status high">High leak</span></div>
-            <div class="memo-row"><span>Quote capture</span><span class="status high">High leak</span></div>
-            <div class="memo-row"><span>Local SEO</span><span class="status med">Medium leak</span></div>
-            <div class="memo-row"><span>Trust proof</span><span class="status med">Medium leak</span></div>
+
+          <div class="hero-proof" aria-label="Platform trust signals">
+            <div>
+              <strong>Strategy</strong>
+              <span>Positioning, offer architecture, and buyer-path planning before pixels.</span>
+            </div>
+            <div>
+              <strong>Build</strong>
+              <span>Lean, responsive, high-performance websites without bloated dependencies.</span>
+            </div>
+            <div>
+              <strong>Growth</strong>
+              <span>Measurement, iteration, and landing systems that support the pipeline.</span>
+            </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <section class="proof-strip" aria-label="Audit authority points">
-      <div class="proof-item">
-        <strong>Buyer-path analysis</strong>
-        <span>Prioritizes the moments that affect calls, quote requests, and after-hours lead capture.</span>
-      </div>
-      <div class="proof-item">
-        <strong>Mobile-first review</strong>
-        <span>Examines the small-screen experience where most urgent local searches happen.</span>
-      </div>
-      <div class="proof-item">
-        <strong>Local SEO lens</strong>
-        <span>Checks title, metadata, service-area relevance, schema, and search intent alignment.</span>
-      </div>
-      <div class="proof-item">
-        <strong>Executive summary</strong>
-        <span>Ranks the fixes by commercial impact instead of handing over a generic checklist.</span>
+    <section class="section" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="section-grid">
+        <div>
+          <p class="section-kicker">Capabilities</p>
+          <h2 id="capabilities-title">A full-stack web partner for businesses past the template stage.</h2>
+        </div>
+        <div>
+          <p class="section-copy">The work is structured around the parts of a website that actually compound: positioning, visual authority, conversion flow, technical performance, and the systems that turn interest into qualified conversations.</p>
+          <div class="capability-grid" aria-label="Website development capabilities">
+            <article class="capability">
+              <span class="icon" aria-hidden="true">01</span>
+              <h3>Executive web strategy</h3>
+              <p>Sharper market positioning, page architecture, service packaging, and CTA hierarchy built around the sales conversation you want to create.</p>
+            </article>
+            <article class="capability">
+              <span class="icon" aria-hidden="true">02</span>
+              <h3>Premium interface design</h3>
+              <p>Modern visual systems with refined typography, confident spacing, and trust-building content patterns that feel expensive on first glance.</p>
+            </article>
+            <article class="capability">
+              <span class="icon" aria-hidden="true">03</span>
+              <h3>High-performance development</h3>
+              <p>Fast static pages, responsive layouts, accessibility-minded markup, clean metadata, and build choices that avoid unnecessary platform drag.</p>
+            </article>
+            <article class="capability">
+              <span class="icon" aria-hidden="true">04</span>
+              <h3>Conversion systems</h3>
+              <p>Lead forms, landing pages, proof sections, analytics events, and follow-up paths designed to move visitors from interest to action.</p>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="findings" aria-labelledby="findings-title">
+    <section class="section light-band" id="proof" aria-labelledby="proof-title">
       <div class="section-grid">
         <div>
-          <p class="section-kicker">Sample diagnosis</p>
-          <h2 id="findings-title">The audit starts with what is costing the business money.</h2>
+          <p class="section-kicker">Proof signals</p>
+          <h2 id="proof-title">Built around the signals serious buyers look for.</h2>
         </div>
         <div>
-          <p class="section-copy">The core offer stays simple: a free AI website audit for a local business. The value is in the framing. We identify the few defects most likely to reduce trust, hide the CTA, or stop a homeowner from requesting a quote.</p>
-          <div class="findings" aria-label="Sample high priority audit findings">
-            <article class="finding">
-              <div><span class="status high">High</span></div>
+          <p class="section-copy">High-end sites have to do more than look polished. They need to quickly answer whether the business is credible, whether the offer is relevant, and whether taking the next step feels worth the visitor's time.</p>
+          <div class="proof-grid" aria-label="Website proof priorities">
+            <article class="proof-card">
+              <span class="proof-value">0.8<small>s</small></span>
+              <h3>Immediate premium read</h3>
+              <p>The first screen is composed to signal quality before the visitor starts evaluating details.</p>
+            </article>
+            <article class="proof-card">
+              <span class="proof-value">5</span>
+              <h3>Trust layers per page</h3>
+              <p>Reviews, process clarity, outcomes, credentials, guarantees, and strong service specificity are placed near decision points.</p>
+            </article>
+            <article class="proof-card">
+              <span class="proof-value">24<small>/7</small></span>
+              <h3>Lead capture readiness</h3>
+              <p>Clear forms and contact routes make it easy to start a qualified conversation outside business hours.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="platform-title">
+      <div class="section-grid">
+        <div>
+          <p class="section-kicker">Platform story</p>
+          <h2 id="platform-title">Not a brochure. A business asset with a clean operating model.</h2>
+        </div>
+        <div>
+          <p class="section-copy">Outlaw Intelligence builds the public-facing system your sales motion can rely on: core site, campaign pages, proof library, technical foundation, and the content structure needed for search and paid traffic.</p>
+          <div class="stack" aria-label="Website platform layers">
+            <article class="stack-item">
+              <div><span class="tag">Identity</span></div>
               <div>
-                <h3>Mobile layout is visibly broken</h3>
-                <p>The mobile page starts with a large blank white area, then the headline, body copy, and phone CTA are clipped off the right side. That damages trust before a homeowner ever calls.</p>
+                <h3>Brand presence that looks aligned with the price point.</h3>
+                <p>Messaging, typography, color, layout, and page rhythm are treated as credibility signals, not decoration.</p>
               </div>
             </article>
-            <article class="finding">
-              <div><span class="status high">High</span></div>
+            <article class="stack-item">
+              <div><span class="tag">Demand</span></div>
               <div>
-                <h3>Request a Quote opens an email draft</h3>
-                <p>The current CTA is a mailto link rather than a structured quote form. A short form with phone, city, issue type, and optional photos would capture more mobile and after-hours leads.</p>
+                <h3>Pages built around intent, urgency, and buyer questions.</h3>
+                <p>Service pages, landing pages, and lead paths are structured so every section has a commercial job.</p>
               </div>
             </article>
-            <article class="finding">
-              <div><span class="status med">Medium</span></div>
+            <article class="stack-item">
+              <div><span class="tag">System</span></div>
               <div>
-                <h3>Local search signals are underbuilt</h3>
-                <p>The title, description, schema, and service pages should do more to reinforce repair, replacement, covers, ladders, and service-area relevance.</p>
-              </div>
-            </article>
-            <article class="finding">
-              <div><span class="status med">Medium</span></div>
-              <div>
-                <h3>Trust proof is not visible soon enough</h3>
-                <p>Reviews, before-and-after examples, warranty language, service areas, and process clarity should appear near the first decision point, not after the visitor has already judged the business.</p>
-              </div>
-            </article>
-            <article class="finding">
-              <div><span class="status low">Low</span></div>
-              <div>
-                <h3>Accessibility and image SEO need cleanup</h3>
-                <p>Blank image alt text is a smaller issue, but it is an easy credibility and accessibility win inside a broader conversion cleanup.</p>
+                <h3>A durable foundation for iteration.</h3>
+                <p>Clean static implementation, analytics-ready markup, responsive behavior, and room to add proof, offers, and campaigns without rebuilding from scratch.</p>
               </div>
             </article>
           </div>
@@ -883,171 +940,78 @@
       </div>
     </section>
 
-    <section class="section" aria-labelledby="evidence-title">
+    <section class="section" id="process" aria-labelledby="process-title">
       <div class="section-grid">
         <div>
-          <p class="section-kicker">Evidence pack</p>
-          <h2 id="evidence-title">The report includes proof, not vague recommendations.</h2>
+          <p class="section-kicker">Process</p>
+          <h2 id="process-title">A focused path from review to launch.</h2>
         </div>
         <div>
-          <p class="section-copy">The audit package pairs commercial findings with visual proof, so the client can see the issue immediately and understand why the recommended fix matters.</p>
-          <div class="evidence">
-            <figure class="shot">
-              <figcaption class="shot-header">Mobile issue <span>Lead risk</span></figcaption>
-              <div class="audit-preview" role="img" aria-label="Audit preview showing mobile homepage content clipped beyond the screen edge">
-                <div class="browser-bar" aria-hidden="true">
-                  <span class="browser-dot"></span>
-                  <span class="browser-dot"></span>
-                  <span class="browser-dot"></span>
-                </div>
-                <div class="mock-site mobile" aria-hidden="true">
-                  <div class="mock-nav"></div>
-                  <div class="mock-line long"></div>
-                  <div class="mock-line long"></div>
-                  <div class="mock-line short"></div>
-                  <div class="mock-button"></div>
-                </div>
+          <p class="section-copy">The engagement stays senior and direct. We diagnose the commercial problem, design the system, build the page set, and leave the business with a site that can keep improving after launch.</p>
+          <div class="process-list" aria-label="Website development process">
+            <article class="process">
+              <div class="step">01</div>
+              <div>
+                <h3>Private build review</h3>
+                <p>We evaluate positioning, visual authority, mobile conversion, search foundations, and the lead path that currently exists.</p>
               </div>
-            </figure>
-            <figure class="shot">
-              <figcaption class="shot-header">Desktop impression <span>Trust review</span></figcaption>
-              <div class="audit-preview" role="img" aria-label="Audit preview showing a desktop homepage with missing above-the-fold trust proof">
-                <div class="browser-bar" aria-hidden="true">
-                  <span class="browser-dot"></span>
-                  <span class="browser-dot"></span>
-                  <span class="browser-dot"></span>
-                </div>
-                <div class="mock-site desktop" aria-hidden="true">
-                  <div class="mock-nav"></div>
-                  <div class="mock-copy">
-                    <div class="mock-line"></div>
-                    <div class="mock-line"></div>
-                    <div class="mock-line short"></div>
-                    <div class="mock-button"></div>
-                  </div>
-                  <div class="mock-photo"></div>
-                </div>
+            </article>
+            <article class="process">
+              <div class="step">02</div>
+              <div>
+                <h3>Blueprint and scope</h3>
+                <p>The build is mapped around a tight set of pages, content proof, conversion goals, and launch requirements.</p>
               </div>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section package" aria-labelledby="package-title">
-      <div class="section-grid">
-        <div>
-          <p class="section-kicker">What they receive</p>
-          <h2 id="package-title">A concise audit package built for owners, not web teams.</h2>
-        </div>
-        <div>
-          <p class="section-copy">Every audit is designed to be read quickly by a local business owner who wants the commercial answer: what is broken, what it is likely costing, and what to fix first.</p>
-          <div class="deliverables" aria-label="Audit deliverables">
-            <article class="deliverable">
-              <span class="number">01</span>
-              <h3>Executive scorecard</h3>
-              <p>A prioritized view of mobile conversion, quote capture, trust proof, SEO basics, and technical credibility.</p>
             </article>
-            <article class="deliverable">
-              <span class="number">02</span>
-              <h3>Opportunity memo</h3>
-              <p>Plain-English analysis of the highest-value fixes, written around revenue impact rather than design preference.</p>
+            <article class="process">
+              <div class="step">03</div>
+              <div>
+                <h3>Design and development</h3>
+                <p>The site is built as a fast, responsive, accessible web experience with premium visual direction and clean technical execution.</p>
+              </div>
             </article>
-            <article class="deliverable">
-              <span class="number">03</span>
-              <h3>Visual evidence</h3>
-              <p>Annotated proof points that make mobile layout problems, weak CTAs, and trust gaps easy to understand.</p>
-            </article>
-            <article class="deliverable">
-              <span class="number">04</span>
-              <h3>Implementation path</h3>
-              <p>A practical first-phase cleanup plan covering the hero, quote form, proof blocks, metadata, schema, and service sections.</p>
+            <article class="process">
+              <div class="step">04</div>
+              <div>
+                <h3>Launch and iteration</h3>
+                <p>After launch, the platform can support landing pages, new service lines, measurement improvements, and ongoing conversion refinement.</p>
+              </div>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="process-title">
-      <div class="section-grid">
-        <div>
-          <p class="section-kicker">How it works</p>
-          <h2 id="process-title">A clean path from review to decision.</h2>
-        </div>
-        <div class="process-list">
-          <article class="process">
-            <div class="process-time">Day 1</div>
-            <div>
-              <h3>Outlaw Intelligence reviews the site through an AI-assisted conversion lens.</h3>
-              <p>The review focuses on local search intent, mobile experience, trust proof, lead capture, and the first-screen buyer decision.</p>
-            </div>
-          </article>
-          <article class="process">
-            <div class="process-time">Day 2</div>
-            <div>
-              <h3>The business receives a short audit memo with the highest-impact fixes.</h3>
-              <p>No charge and no pressure. If the findings are useful, the business can keep the report whether or not implementation moves forward.</p>
-            </div>
-          </article>
-          <article class="process">
-            <div class="process-time">Next</div>
-            <div>
-              <h3>If the priorities make sense, the cleanup can become a focused implementation project.</h3>
-              <p>The recommended starter scope stays practical: fix the mobile hero, replace the mailto quote path, add trust proof, improve metadata and schema, and build out service sections.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="audit-offer" aria-labelledby="offer-title">
+    <section class="section" id="contact" aria-labelledby="contact-title">
       <div class="cta">
         <div>
-          <p class="section-kicker">Free audit offer</p>
-          <h2 id="offer-title">Show the owner the leak before asking for the project.</h2>
-          <p class="section-copy">The CTA path remains direct: offer to send the audit at no cost, let the report establish credibility, then discuss implementation only if the fixes make sense.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="mailto:dylan@outlawintelligence.com?subject=Free%20AI%20Website%20Audit&amp;body=Hi%20Dylan%2C%0A%0AI%27d%20like%20to%20see%20the%20free%20AI%20website%20audit.%0A">Request the free audit</a>
-            <a class="button secondary" href="#findings">Review sample findings</a>
+          <p class="section-kicker">Private build review</p>
+          <h2 id="contact-title">Bring the site up to the standard of the company.</h2>
+          <p class="section-copy">For businesses with real expertise, strong economics, and a website that no longer reflects either. Request a private review and we will identify the highest-leverage path to a premium web presence.</p>
+          <div class="section-actions">
+            <a class="button primary" href="mailto:dylan@outlawintelligence.com?subject=Private%20Build%20Review%20Request&amp;body=Hi%20Dylan%2C%0A%0AI%27d%20like%20to%20request%20a%20private%20build%20review%20for%20our%20website.%0A%0ACompany%3A%0AWebsite%3A%0APriority%3A%0A">Email Outlaw Intelligence</a>
+            <a class="button secondary" href="#process">See the process</a>
           </div>
         </div>
-        <div>
-          <div class="cta-panel">
-            <div class="cta-panel-header">
-              <strong>Recommended starter cleanup</strong>
-              <span>For local service businesses with conversion leaks</span>
-            </div>
-            <ul class="offer-list">
-              <li>Fix the mobile hero and clipped layout</li>
-              <li>Replace the mailto quote CTA with a real form</li>
-              <li>Add reviews, before-and-after proof, warranty language, and service-area credibility</li>
-              <li>Improve title, meta description, local schema, and accessibility basics</li>
-              <li>Add service sections for repair, replacement, covers, and ladders</li>
-            </ul>
+        <aside class="cta-panel" aria-label="Engagement priorities">
+          <div class="cta-panel-header">
+            <strong>Typical first engagement</strong>
+            <span>Premium redesign and conversion rebuild for an established service business.</span>
           </div>
-
-          <div class="email">Hi Window Wells Utah team,
-
-I was looking at your site and noticed a few things that may be costing you quote requests, especially on mobile.
-
-The biggest one: on a phone, the page starts with a large blank space and the headline/body/buttons appear clipped off the side. Since most homeowners searching for window well repair or replacement are probably on mobile, that is a real conversion leak.
-
-I also noticed the quote button opens an email draft instead of a short quote form. For this type of work, a simple form with phone, city, issue type, and optional photo upload would likely capture more leads.
-
-I put together a short website audit showing the top fixes I would make first. No charge and no pressure. If the fixes make sense, we can talk implementation. If not, keep the report.
-
-Would you like me to send it over?
-
-Thank you,
-Dylan Walls
-Outlaw Intelligence LLC</div>
-        </div>
+          <ul class="cta-list">
+            <li>Messaging and page architecture for the core offer</li>
+            <li>Homepage, service pages, proof sections, and conversion paths</li>
+            <li>Responsive static implementation with accessible, fast-loading markup</li>
+            <li>Metadata, structured content, analytics hooks, and launch cleanup</li>
+            <li>Post-launch recommendations for search, campaigns, and proof expansion</li>
+          </ul>
+        </aside>
       </div>
     </section>
 
     <footer class="footer">
-      <span>Outlaw Intelligence LLC | AI Website Audit</span>
-      <span>Prepared as a premium local-business audit offer</span>
+      <span>Outlaw Intelligence LLC | Premium website development platform</span>
+      <span><a href="mailto:dylan@outlawintelligence.com">dylan@outlawintelligence.com</a></span>
     </footer>
   </main>
 </body>
